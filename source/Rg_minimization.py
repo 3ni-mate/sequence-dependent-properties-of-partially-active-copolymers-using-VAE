@@ -115,15 +115,10 @@ def latent_to_real(z, model):
     z = torch.as_tensor(z, dtype=torch.float32, device=model_device).reshape(1, -1)
     # 1D decoder output: (batch, channel, length) = (1, 1, 256).
     probabilities = model.decoder(z)[0, 0].cpu().numpy()
-    length = 100
     num_seq = 3
-    old_idx = np.linspace(0, 1, len(probabilities))
-    new_idx = np.linspace(0, 1, length)
-    y = np.interp(new_idx, old_idx, probabilities)
     sequences = []
     for i in range(num_seq):
-        mask = np.random.uniform(0, 1, length)
-        sequences.append("".join("A" if p > r else "B" for p, r in zip(y, mask)))
+        sequences.append("".join("A" if p == 1 else "B" for p in np.round(probabilities)))
     return sequences
 
 
