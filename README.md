@@ -1,4 +1,4 @@
-# Sequence-dependent properties of 2 partially active copolymers using a VAE
+# Sequence-dependent properties of partially active copolymers using a VAE
 
 This repository contains the code used in our study, *“Discovery of sequence-dependent conformational properties of 2 partially active copolymers using variational autoencoder.”*
 
