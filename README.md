@@ -8,7 +8,7 @@ The `source` folder contains the Python script for optimizing the radius of gyra
 
 We also include a script for maximizing Wh1 'loop_maximization.py' to demonstrate the versatility of the approach.
 
-An additional VAE model 'vae_different_A_fraction_lat_6_30k.pth' is available for optimization. It was trained on a more diverse dataset in which the fraction of A monomers ranged from 0.1 to 0.9.
+An additional VAE model `vae_different_A_fraction_lat_6_30k.pth` is available for optimization. It was trained on a more diverse dataset in which the fraction of A monomers ranged from 0.1 to 0.9.
 
 ## LAMMPS inputs
 
