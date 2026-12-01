@@ -4,9 +4,9 @@ This repository contains the code used in our study, *“Discovery of sequence-d
 
 ## Source code
 
-The `source` folder contains the Python script for optimizing the radius of gyration and the Jupyter notebooks with the VAE source code. To run the optimization script, download `vae_polymer_model_4dim.pth` and place it in the same folder as the script.
+The `source` folder contains the Python script for optimizing the radius of gyration `Rg_minimization.py` and the Jupyter notebooks with the VAE source code. To run the optimization script, download `vae_polymer_model_4dim.pth` and place it in the same folder as the script.
 
-We also include a script for maximizing Wh1 to demonstrate the versatility of the approach.
+We also include a script for maximizing Wh1 'loop_maximization.py' to demonstrate the versatility of the approach.
 
 An additional VAE model is available for optimization. It was trained on a more diverse dataset in which the fraction of A monomers ranged from 0.1 to 0.9.
 
